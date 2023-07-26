@@ -1,4 +1,7 @@
 [[Home]]  
 [[Crediti]]  
-* [[Crediti liberi]]  
+> [[Crediti curricolari]]  
+> [[Crediti extracurricolari]]  
+> [[Crediti liberi]]
+
 [[Intraprendenti]]
