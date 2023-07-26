@@ -1,8 +1,8 @@
 <ul>
-  <li>Home
+  <li>[[Home]]
     <ul>
-      <li>Crediti</li>
-      <li>Intraprendenti</li>
+      <li>[[Crediti]]</li>
+      <li>[[Intraprendenti]]</li>
     </ul>
 </li>
 </ul>
