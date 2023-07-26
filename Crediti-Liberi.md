@@ -13,9 +13,9 @@ Puoi vedere queste liste alla pagina del tuo [[piano di studio]]:
 ## Wow, che... schifo. Posso fare qualcos'altro?
 
 Se previsto dal piano di studi, puoi sostituire gli insegnamenti a scelta compresi nei cataloghi dei crediti liberi con:
-* tirocinio 
-* altre attività formative erogate sia all’interno sia all’esterno dell’Ateneo
-* varie combinazioni di insegnamento a scelta/attività formative/tirocinio
+* Tirocinio 
+* Altre attività formative erogate sia all’interno sia all’esterno dell’Ateneo
+* Varie combinazioni di insegnamento a scelta/attività formative/tirocinio
 
 ***
 Gli studenti che, a seguito del passaggio interno, hanno avuto il riconoscimento dell'insegnamento caratterizzante come credito libero del 3° anno, potranno eliminare il modulo generico al momento della compilazione del piano carriera.
