@@ -1,0 +1,30 @@
+## Cos'è l'interruzione della carriera?
+L'interruzione della carriera si verifica quando, per l'intero anno accademico, non effettui l'iscrizione. L'interruzione comporta l'impossibilità di:
+* Frequentare le lezioni
+* Sostenere gli esami
+* Richiedere il passaggio interno ad altro corso di laurea
+* Richiedere il congedo verso altro Ateneo
+* Godere di eventuali agevolazioni economiche
+* Richiedere la sospensione della carriera
+* Effettuare ogni atto di carriera
+
+La ripresa degli studi è possibile solo se non si rientra nella condizione di decadenza dagli studi. Nel momento in cui si riprende la carriera dopo uno o più anni di mancata iscrizione, occorre innanzitutto saldare eventuali debiti relativi all'ultimo anno di iscrizione oltre una quota fissa di € 100,00 per ogni anno di mancata iscrizione.
+***
+## Cos'è la rinuncia agli studi?
+Se decidi che non vuoi più frequentare il Poli, puoi rinunciare al proseguimento degli studi.
+Dovrai saldare i debiti che hai nei confronti del Politecnico (speravi che ti lasciassero uscire senza pagare, eh?), ma, se fai la richiesta prima della scadenza della seconda rata, non dovrai pagarla.
+### Cosa mi rimane?
+Tutti i certificati rilasciati, relativi alla carriera scolastica precedentemente e regolarmente percorsa, sono integrati da una dichiarazione attestante la rinuncia agli studi.
+### Come faccio?
+La procedura da seguire per effettuare la rinuncia agli studi è la seguente:
+* Accedere alla propria [[pagina personale]] del Portale della didattica
+* Selezionare il servizio Rinuncia al proseguimento degli studi presente all'interno della sezione SOSPENSIONE/RIPRESA/CONGEDO/RINUNCIA - TAB Segreteria online
+* Dichiarare la presa visione degli effetti conseguenti la rinuncia agli studi
+* Seguire le indicazioni online per il pagamento dei 16,00 € relativi all'imposta di bollo
+* Effettuare il pagamento
+* Proseguire per inoltrare la richiesta
+* Proseguire la propria vita con il cuore più leggero.
+### E se io smetto di frequentare e di pagare, senza fare la rinuncia agli studi?
+
+***
+Trovi informazioni ufficiali nella [[guida dello studente]].
