@@ -10,3 +10,7 @@ Vai su [polito,it](www.polito.it), premi "login" e inserisci le tue credenziali.
 
 ## Dove trovo la mail personale?
 Nella sezione "posta" della pagina personale.
+
+***
+
+Esiste anche l'app Polito APP (è in fase di creazione anche Polito Students), che permette di accedere facilmente all'area personale da dispositivi mobili.
