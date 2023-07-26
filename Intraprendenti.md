@@ -59,7 +59,8 @@ Se non fai o non passi l'esame di accertamento, sei fuori dal percorso Intrapren
 ***
 ## Cosa ci guadagno?
 
-La partecipazione al percorso è segnalata sul Diploma Supplement ("relazione informativa
+Prima di tutto, ottieni dei [[crediti extracurricolari]].  
+Poi, la partecipazione al percorso è segnalata sul Diploma Supplement ("relazione informativa
 che integra il titolo di laurea con lo scopo di migliorare la trasparenza internazionale dei titoli
 attraverso la descrizione del curriculum degli studi effettivamente seguito") e gli studenti ricevono, al termine della frequenza, l’attestato conclusivo di partecipazione e la possibilità di richiedere l'Open Badge: un attestato digitale che rende visibile in maniera semplice e immediata le competenze acquisite durante il percorso universitario (dalle conoscenze disciplinari e tecniche alle soft skills).
 Gli Open Badge sono composti da un’immagine grafica e da metadati riguardanti la competenza che il badge rappresenta e la persona a cui il badge è stato assegnato.
