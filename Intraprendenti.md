@@ -55,7 +55,7 @@ didattico
 ## E se ho fatto la maturità all'estero?
 Verrà accertata la
 conoscenza della lingua italiana mediante test informatizzato (ti invieranno una mail all'indirizzo mail personale (se non sai dove trovarla, vedi [[pagina personale]])) oppure presentando certificazione sostitutiva 2 (livello B1 QCER o
-superiori)/esonero come indicato in [questa pagina del Poli](https://didattica.polito.it/zxd/b5eda0a74558a342cf659187f06f746f/9dde3c1deee7c791026d6a0ac91322bb/773d6206a1618054e050c0828c376baf?1538476109894) oppure nella pagina [[certificazioni di lingua italiana]] di questa wiki.  
+superiori)/esonero - vedi la pagina [[certificazioni di lingua italiana]].  
 Se non fai o non passi l'esame di accertamento, sei fuori dal percorso Intraprendenti.
 
 ***
