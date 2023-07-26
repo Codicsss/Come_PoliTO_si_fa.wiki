@@ -1,8 +1,4 @@
-<ul>
-  <li>[[Home]]
-    <ul>
-      <li>[[Crediti]]</li>
-      <li>[[Intraprendenti]]</li>
-    </ul>
-</li>
-</ul>
+[[Home]]
+[[Crediti]]
+* [[Crediti liberi]]
+[[Intraprendenti]]
