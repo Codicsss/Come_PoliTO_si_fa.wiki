@@ -1,5 +1,5 @@
 ## Tipi di crediti
 Esistono diversi tipi di crediti:
-* [[crediti curricolari]]
+* [[crediti formativi]]
 * [[crediti extracurricolari]]
 * [[crediti liberi]]
