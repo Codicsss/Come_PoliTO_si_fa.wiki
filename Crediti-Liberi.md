@@ -23,6 +23,6 @@ Gli studenti che, a seguito del passaggio interno, hanno avuto il riconoscimento
 
 
 ***
-Per saperne di più: https://didattica.polito.it/guida/2023/it/crediti_liberi_ingegneria?cds=22&sdu=32   
+Per saperne di più sui crediti liberi: https://didattica.polito.it/guida/2023/it/crediti_liberi_ingegneria?cds=22&sdu=32   
 ***
 Per saperne di più sugli altri tipi di crediti, puoi andare alla voce [[crediti]].
