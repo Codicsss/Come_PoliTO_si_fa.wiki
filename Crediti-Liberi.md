@@ -1,0 +1,17 @@
+## Cosa sono i crediti liberi?
+Esistono, solitamente dal secondo anno, degli insegnamenti "a scelta": hai a disposizione due liste e devi (devi, eh. Non puoi non farli. "Liberi" è un'illusione.) scegliere due corsi di studi, *uno per ogni lista*. Le liste sono:  
+* Crediti liberi "Grandi Sfide Globali", previsti al 2° anno, II periodo didattico;
+* Crediti liberi 3° anno, previsti al... terzo anno.
+
+
+Se previsto dal piano di studi, puoi sostituire gli insegnamenti a scelta compresi nei cataloghi dei crediti liberi con:
+* tirocinio 
+* altre attività formative erogate sia all’interno sia all’esterno dell’Ateneo
+* varie combinazioni di insegnamento a scelta/attività formative/tirocinio
+
+Gli studenti che, a seguito del passaggio interno, hanno avuto il riconoscimento dell'insegnamento caratterizzante come credito libero del 3° anno, potranno eliminare il modulo generico al momento della compilazione del piano carriera.
+
+
+
+***
+Per saperne di più: https://didattica.polito.it/guida/2023/it/crediti_liberi_ingegneria?cds=22&sdu=32
