@@ -8,4 +8,4 @@ Non sono la stessa cosa dei [[crediti liberi]].
 A niente. Sono presi in considerazione nel momento in cui ti laurei, per darti un voto un po' più alto, ma non è detto che succeda nemmeno questo e non hanno nessun'altra utilità.  
 (Vedi: https://it.wikipedia.org/wiki/Truffa_(ordinamento_italiano))
 ***
-Per saperne di più sui crediti, puoi andare alla voce [[crediti]].
+Per saperne di più sugli altri tipi di crediti, puoi andare alla voce [[crediti]].
