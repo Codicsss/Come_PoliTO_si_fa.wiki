@@ -7,5 +7,6 @@
 * [[Intraprendenti]]
 * [[Mense universitarie]]
 * [[Pagina personale]]
+* [Portale della didattica](Pagina personale)
 * [Sessioni](Sessione)
 * [[Piano di studio]]
