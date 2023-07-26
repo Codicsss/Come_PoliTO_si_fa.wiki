@@ -15,4 +15,6 @@ Nella sezione "posta" della pagina personale.
 
 Esiste anche l'app Polito APP (è in fase di creazione anche Polito Students), che permette di accedere facilmente all'area personale da dispositivi mobili.
 
+***
+
 [Il portale della didattica ha all'incirca quest'aspetto](https://github.com/Codicsss/Come_PoliTO_si_fa/files/12177451/Portale.della.Didattica.-.Studente.pdf)
