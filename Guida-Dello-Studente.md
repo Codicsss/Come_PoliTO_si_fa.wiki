@@ -1,5 +1,6 @@
 ## Cos'è la guida dello studente?
-Lo strumento più potente che hai nelle tue mani. Ci sono un sacchissimo di informazioni utili sul funzionamento del Poli. E infatti nessuno sa della sua esistenza.
+Lo strumento più potente che hai nelle tue mani. Ci sono un sacchissimo di informazioni utili sul funzionamento del Poli.  
+E infatti nessuno sa della sua esistenza.
 
 ***
 ## Come ci navigo?
