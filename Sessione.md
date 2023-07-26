@@ -18,4 +18,5 @@ Esistono delle sessioni dette straordinarie, che sono:
 * Nei mesi di marzo e aprile
 * Nei mesi di ottobre e novembre
 
-Queste sessioni sono valide solo per chi ha già frequentato tutti i corsi del suo percorso di laurea, ma deve ancora dare degli esami per potersi laureare. Sono disponibili solo per la laurea triennale, e permettono di dare solo un esame per volta. Inoltre, l'esame deve essere del semestre appena passato.
+Queste sessioni sono valide solo per chi ha già frequentato tutti i corsi del suo percorso di laurea, ma deve ancora dare degli esami per potersi laureare. Sono disponibili solo per la laurea triennale, e permettono di dare solo un esame per volta. Inoltre, l'esame deve essere del semestre appena passato.  
+Se stai pensando "ma è terribile", sappi che lo pensiamo tuttx in sala.
