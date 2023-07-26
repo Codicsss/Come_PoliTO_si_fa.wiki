@@ -5,5 +5,5 @@
 * [[Intraprendenti]]
 * [[Mense universitarie]]
 * [[Pagina personale]]
-* [Sessioni]([[Sessione]])
+* [Sessioni](Sessione)
 * [[Piano di studio]]
