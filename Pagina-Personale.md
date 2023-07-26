@@ -9,4 +9,4 @@ Vai su [polito,it](www.polito.it), premi "login" e inserisci le tue credenziali.
 ***
 
 ## Dove trovo la mail personale?
-Nella pagina "posta" della pagina personale.
+Nella sezione "posta" della pagina personale.
