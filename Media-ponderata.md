@@ -12,7 +12,3 @@ Il calcolo della media ponderata si fa così:
 * prodotto dei voti per il numero di crediti: 24x10=240; 20x8=160; 28x6=168
 * somma dei risultati ottenuti: 240+160+168=568
 * divisione del risultato per il numero totale di crediti dei 3 esami: 568/24=23,67
-
-
-Qualora lo studente acquisisca più dei crediti minimi necessari,
-verranno presi in considerazione gli esami con votazione migliore
