@@ -22,7 +22,7 @@ esempio, tutti gli studenti soggetti a trasferimento, rinuncia -Ad eccezione di 
 >1. Voto di maturità
 >1. Minore età anagrafica (chi è nato prima, se tutti gli altri parametri sono uguali, vince)
 
-> Se sei in cima alla graduatoria, riceverai una mail all'indirizzo [mail personale]([[pagina personale]]). Se non segui le indicazioni nella mail entro 3 giorni dalla ricezione, sei fuori dal percorso Intraprendenti.
+> Se sei in cima alla graduatoria, riceverai una mail all'indirizzo mail personale (se non sai dove trovarla, vedi [[pagina personale]]). Se non segui le indicazioni nella mail entro 3 giorni dalla ricezione, sei fuori dal percorso Intraprendenti.
 
 **Se sei al secondo semestre del primo anno o oltre:**
 > Ormai hai capito come funziona il Poli, dai. Apri [questa scheda](https://didattica.polito.it/zxd/b5eda0a74558a342cf659187f06f746f/9dde3c1deee7c791026d6a0ac91322bb/e8ca0b28074340d3e050c0828c371b7c?1663325056794), vai a fine pagina 4 e leggi.
@@ -49,12 +49,17 @@ didattico
 
 **Ci sono altri motivi per cui dovrebbero buttarmi fuori?**
 >Sì, la "cattiva condotta". In generale, sputare in faccia a un professore non è raccomandabile.
+
+***
+
 ## E se ho fatto la maturità all'estero?
 Verrà accertata la
 conoscenza della lingua italiana mediante test informatizzato (ti invieranno una mail all'indirizzo [mail personale]([[pagina personale]])) oppure presentando certificazione sostitutiva 2 (livello B1 QCER o
 superiori)/esonero come indicato in [questa pagina del Poli](https://didattica.polito.it/zxd/b5eda0a74558a342cf659187f06f746f/9dde3c1deee7c791026d6a0ac91322bb/773d6206a1618054e050c0828c376baf?1538476109894) oppure nella pagina [[certificazioni lingua inglese]] di questa wiki.  
 Se non fai o non passi l'esame di accertamento, sei fuori dal percorso Intraprendenti.
+
 ***
+
 ## Cosa ci guadagno?
 
 * Ottieni dei [[crediti extracurricolari]].  
