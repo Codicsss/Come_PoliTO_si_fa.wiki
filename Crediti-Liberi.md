@@ -4,10 +4,10 @@ Esistono, solitamente dal secondo anno, degli insegnamenti "a scelta": hai a dis
 * Crediti liberi 3° anno, previsti al... terzo anno.
 
 Puoi vedere queste liste alla pagina del tuo [[piano di studio]]:
-> Scegli il tuo indirizzo di studio  
-> Seleziona il tuo piano didattico ("Orientamento generalista", se sei nel corso normale, intraprendenti se sei tra gli [[intraprendenti]] e così via)  
-> Scorri fino al secondo anno  
-> Clicka su "Crediti liberi dal catalogo di Ateneo “Grandi Sfide Globali”"  
+* Scegli il tuo indirizzo di studio  
+* Seleziona il tuo piano didattico ("Orientamento generalista", se sei nel corso normale, intraprendenti se sei tra gli [[intraprendenti]] e così via)  
+* Scorri fino al secondo anno  
+* Clicka su "Crediti liberi dal catalogo di Ateneo “Grandi Sfide Globali”"  
 
 ***
 ## Wow, che... schifo. Posso fare qualcos'altro?
