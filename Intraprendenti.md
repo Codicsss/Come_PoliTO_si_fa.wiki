@@ -3,7 +3,7 @@
 Il percorso Intraprendenti è un percorso creato per studenti particolarmente meritevoli. È costituito da corsi che non prevedono un esame finale e permettono di ottenere [[crediti extracurricolari]]. Si tratta di un percorso triennale che inizia al primo semestre del primo anno per chi non studia Architettura, Pianificazione o Design e comunicazione, mentre inizia al secondo semestre del primo anno per chi studia Architettura, Pianificazione o Design e comunicazione. Una volta dentro, non sei necessariamente dentro per sempre, ma vengono effettuati dei controlli per verificare che soddisfi i requisiti di permanenza. 
 ***
 ## Come faccio a sapere se sono meritevole?
-Come puoi sapere se sei meritevole di entrare o di rimanere all'interno del percorso Intraprendenti?
+Ecco come sapere se sei meritevole di entrare o di rimanere all'interno del percorso Intraprendenti:
 
 
 **Se sei al primo semestre del primo anno:**
