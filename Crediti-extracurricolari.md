@@ -1,0 +1,10 @@
+# Crediti Extracurricolari
+
+## Cosa sono?
+Si tratta di crediti, per l'appunto, non curricolari. Questo significa che non sono conteggiati tra i crediti necessari per la laurea.
+
+***
+
+## Quindi, a cosa servono?
+A niente. Sono presi in considerazione nel momento in cui ti laurei, per darti un voto un po' più alto, ma non hanno nessun'altra utilità.  
+(Vedi: https://it.wikipedia.org/wiki/Truffa_(ordinamento_italiano))
