@@ -14,7 +14,7 @@ trattarsi della prima iscrizione assoluta presso qualsiasi Università (sono per
 esempio, tutti gli studenti soggetti a trasferimento, rinuncia -Ad eccezione di rinunce riferite all’anno di immatricolazione per il quale si richiede l’accesso-, abbreviazione di carriera, studenti che replicano un titolo di studio del medesimo livello etc)
 >* Devi aver totalizzato un punteggio pari o superiore a 70 nel test d'ammissione TIL.
 
->A questo punto, vieni inserito in graduatoria: i posti in tutto sono 200 (40 se studi Architettura, Pianificazione o Design e comunicazione), per cui, se ci sono più di 200 persone idonee, potresti non essere ancora dentro. Le graduatorie sono ordinate in base al voto ottenuto al test TIL e, in caso di parità del voto, in base a (in ordine di importanza):  
+>A questo punto, vieni inserito in graduatoria: i posti in tutto sono 200 (40 se studi Architettura, Pianificazione o Design e Comunicazione), per cui, se ci sono più di 200 persone idonee, potresti non essere ancora dentro. Le graduatorie sono ordinate in base al voto ottenuto al test TIL e, in caso di parità del voto, in base a (in ordine di importanza):  
 >1. Punteggio ottenuto nella sezione di matematica
 >1. Punteggio ottenuto nella sezione di comprensione del testo e logica
 >1. Punteggio ottenuto nella sezione di fisica
@@ -29,7 +29,7 @@ esempio, tutti gli studenti soggetti a trasferimento, rinuncia -Ad eccezione di 
 ***
 ## E una volta che sono dentro, come faccio a rimanerci?
 Se non soddisfi i requisiti, ti buttano fuori e registrano i crediti extracurricolari che hai acquisito fino a quel momento, e potranno essere usati come [[crediti liberi]].  Non sarà possibile ricevere l’attestato di partecipazione al Progetto e il rilascio
-dell’Open Badge del Progetto.
+dell’Open Badge del Progetto.  
 Per rimanere dentro:
 
 **Al termine della [[sessione]] invernale del primo anno, devi:**
@@ -57,11 +57,11 @@ Se non fai o non passi l'esame di accertamento, sei fuori dal percorso Intrapren
 ***
 ## Cosa ci guadagno?
 
-Prima di tutto, ottieni dei [[crediti extracurricolari]].  
-Poi, la partecipazione al percorso è segnalata sul Diploma Supplement ("relazione informativa
+* Ottieni dei [[crediti extracurricolari]].  
+* La partecipazione al percorso è segnalata sul Diploma Supplement ("relazione informativa
 che integra il titolo di laurea con lo scopo di migliorare la trasparenza internazionale dei titoli
-attraverso la descrizione del curriculum degli studi effettivamente seguito") e gli studenti ricevono, al termine della frequenza, l’attestato conclusivo di partecipazione e la possibilità di richiedere l'Open Badge: un attestato digitale che rende visibile in maniera semplice e immediata le competenze acquisite durante il percorso universitario (dalle conoscenze disciplinari e tecniche alle soft skills).
-Gli Open Badge sono composti da un’immagine grafica e da metadati riguardanti la competenza che il badge rappresenta e la persona a cui il badge è stato assegnato.
+attraverso la descrizione del curriculum degli studi effettivamente seguito")
+* Ricdevi l’attestato conclusivo di partecipazione e la possibilità di richiedere l'Open Badge ("un attestato digitale che rende visibile in maniera semplice e immediata le competenze acquisite durante il percorso universitario". Gli Open Badge sono composti da un’immagine grafica e da metadati riguardanti la competenza che il badge rappresenta e la persona a cui il badge è stato assegnato.)
 ***
 ## Devo pagare un supplemento per frequentare il corso intraprendenti?
 
