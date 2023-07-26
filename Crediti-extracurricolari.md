@@ -1,7 +1,8 @@
 # Crediti Extracurricolari
 
 ## Cosa sono?
-Si tratta di crediti, per l'appunto, non curricolari. Questo significa che non sono conteggiati tra i crediti necessari per la laurea.
+Si tratta di crediti, per l'appunto, non curricolari. Questo significa che non sono conteggiati tra i crediti necessari per la laurea.   
+Non sono la stessa cosa dei [[crediti liberi]]. Una lista dei tipi di crediti è alla pagina [[crediti]].
 
 ***
 
