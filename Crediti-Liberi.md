@@ -3,6 +3,10 @@ Esistono, solitamente dal secondo anno, degli insegnamenti "a scelta": hai a dis
 * Crediti liberi "Grandi Sfide Globali", previsti al 2° anno, II periodo didattico;
 * Crediti liberi 3° anno, previsti al... terzo anno.
 
+Puoi vedere queste liste alla pagina dell'[[offerta formativa]] del tuo corso, nella sezione "catalogo dei crediti liberi".
+
+***
+## Wow, che... schifo. Posso fare qualcos'altro?
 
 Se previsto dal piano di studi, puoi sostituire gli insegnamenti a scelta compresi nei cataloghi dei crediti liberi con:
 * tirocinio 
