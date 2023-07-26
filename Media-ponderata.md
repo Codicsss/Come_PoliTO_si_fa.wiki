@@ -1,4 +1,3 @@
-# Media ponderata
 Una media ponderata è una media in cui non tutti gli elementi che concorrono alla creazione del risultato hanno la stessa importanza.  
 Si calcola così:  
 Si fanno i prodotti del voto degli esami superati per il 
