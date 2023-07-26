@@ -4,4 +4,5 @@
 * [[Crediti]]
 * [[Intraprendenti]]
 * [[Mense universitarie]]
+* [[Pagina personale]]
 * [[Piano di studio]]
