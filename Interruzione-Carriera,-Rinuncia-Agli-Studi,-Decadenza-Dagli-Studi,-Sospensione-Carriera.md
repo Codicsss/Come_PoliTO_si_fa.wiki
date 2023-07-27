@@ -8,7 +8,7 @@ L'interruzione della carriera si verifica quando, per l'intero anno accademico, 
 * Richiedere la sospensione della carriera
 * Effettuare ogni atto di carriera
 
-La ripresa degli studi è possibile solo se non si rientra nella condizione di decadenza dagli studi. Nel momento in cui si riprende la carriera dopo uno o più anni di mancata iscrizione, occorre innanzitutto saldare eventuali debiti relativi all'ultimo anno di iscrizione oltre una quota fissa di € 100,00 per ogni anno di mancata iscrizione.
+La ripresa degli studi è possibile solo se non si rientra nella condizione di [decadenza dagli studi](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-la-decadenza-dagli-studi). Nel momento in cui si riprende la carriera dopo uno o più anni di mancata iscrizione, occorre innanzitutto saldare eventuali debiti relativi all'ultimo anno di iscrizione oltre una quota fissa di € 100,00 per ogni anno di mancata iscrizione.
 ***
 ## Cos'è la rinuncia agli studi?
 Se decidi che non vuoi più frequentare il Poli, puoi rinunciare al proseguimento degli studi.
@@ -25,7 +25,7 @@ La procedura da seguire per effettuare la rinuncia agli studi è la seguente:
 * Proseguire per inoltrare la richiesta
 * Proseguire la propria vita con il cuore più leggero.
 ### E se io smetto di frequentare e di pagare, senza fare la rinuncia agli studi?
-Sarebbe meglio farla, perché se accumuli debiti prima che si accorgano che hai smesso di frequentare probabilmente ti vengono a cercare a casa con i dobermann.  
+Sarebbe meglio farla, perché se accumuli debiti prima che si accorgano che hai smesso di frequentare (prima della [decadenza dagli studi](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-la-decadenza-dagli-studi)) probabilmente ti vengono a cercare a casa con i dobermann.  
 ### Nota del redattore
 Nonostante le pressioni sociali ti dicano il contrario, non c'è nulla di sbagliato in te se decidi di abbandonare gli studi.
 ***
