@@ -39,12 +39,18 @@ A coloro che si sono immatricolati prima dell'A.A. 2016/17, le regole sulla deca
 * Gli anni di iscrizione full-time e gli anni di mancata iscrizione contano 1/anno.
 * Gli anni di iscrizione part-time contano 0,5/anno. 
 ***
-### Cos'è la sospensione carriera?
+## Cos'è la sospensione carriera?
 La sospensione è un'interruzione volontaria e temporanea della carriera che può essere concessa a tutti coloro che sono iscritti regolarmente ad un corso di Laurea/Laurea magistrale/Laurea specialistica nei seguenti casi:
 * gravidanza (allegare autocertificazione)
 * nascita/adozione di ciascun/a figlio/a per l'anno accademico precedente o successivo all'evento (allegare dichiarazione sostitutiva di certificazione oppure di atto di notorietà)
 * infermità gravi e prolungate (non inferiori a sei mesi) per l'anno accademico concomitante o successivo all'evento (allegare certificazione)
 * servizio civile nazionale, servizio civile europeo, servizio civile internazionale, servizio militare e iscrizione a istituti di formazione militare italiani (allegare dichiarazione sostitutiva di atto di notorietà) - in questo caso, la sospensione può essere richiesta una sola volta nel corso della carriera universitaria
 * gravi motivi personali o familiari (debitamente documentati e non inferiori a sei mesi)
+
+A coloro che si sono iscritti per la prima volta al sistema universitario italiano la sospensione può essere concessa solo per maternità/paternità, infermità gravi.
+Durante il periodo di sospensione  non è possibile compiere alcun atto di carriera né richiedere all'Ufficio Tasse e Segreteria Generale il rilascio di certificati relativi alla propria carriera, sui quali verrà riportato il periodo di interruzione, ma non la motivazione della stessa.
+
+Esclusi i casi di gravidanza, nascita/adozione, infermità gravi e prolungate, gravi motivi personali/familiari: la sospensione deve essere richiesta nell'anno accademico precedente quello per cui la si richiede. Di conseguenza, l'iscrizione all'anno accademico per cui si chiede la sospensione non deve essere effettuata.
+Nota bene: non è possibile richiedere la sospensione dopo i termini di iscrizione. 
 ***
 Trovi informazioni ufficiali nella [[guida dello studente]].
