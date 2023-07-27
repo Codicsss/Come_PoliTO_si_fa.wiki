@@ -52,5 +52,10 @@ Durante il periodo di sospensione  non è possibile compiere alcun atto di carri
 
 Esclusi i casi di gravidanza, nascita/adozione, infermità gravi e prolungate, gravi motivi personali/familiari: la sospensione deve essere richiesta nell'anno accademico precedente quello per cui la si richiede. Di conseguenza, l'iscrizione all'anno accademico per cui si chiede la sospensione non deve essere effettuata.  
 Nota bene: non è possibile richiedere la sospensione dopo i termini di iscrizione. 
+### Come faccio?
+La domanda di sospensione della carriera deve essere effettuata mediante apposita procedura online disponibile nella pagina personale, TAB Segreteria online - sezione SOSPENSIONE/RIPRESA/CONGEDO/RINUNCIA.
+Sarà necessario:
+* Selezionare la motivazione della richiesta tra quelle elencate e allegare quanto richiesto in base alla motivazione scelta: in base all'opzione viene selezionato automaticamente l'anno accademico per il quale si sta effettuando la richiesta di sospensione oppure viene consentito di scegliere l'anno accademico
+* Pagare l'importo di 16,00 €, corrispondenti alla marca da bollo virtuale necessaria per inoltrare la richiesta (l'imposta di bollo **non viene rimborsata in caso di rigetto della richiesta di sospensione** perché poverini quelli del Poli non li paghiamo già abbastanza).
 ***
 Trovi informazioni ufficiali nella [[guida dello studente]].
