@@ -50,7 +50,7 @@ La sospensione è un'interruzione volontaria e temporanea della carriera che pu�
 A coloro che si sono iscritti per la prima volta al sistema universitario italiano la sospensione può essere concessa solo per maternità/paternità, infermità gravi.
 Durante il periodo di sospensione  non è possibile compiere alcun atto di carriera né richiedere all'Ufficio Tasse e Segreteria Generale il rilascio di certificati relativi alla propria carriera, sui quali verrà riportato il periodo di interruzione, ma non la motivazione della stessa.
 
-Esclusi i casi di gravidanza, nascita/adozione, infermità gravi e prolungate, gravi motivi personali/familiari: la sospensione deve essere richiesta nell'anno accademico precedente quello per cui la si richiede. Di conseguenza, l'iscrizione all'anno accademico per cui si chiede la sospensione non deve essere effettuata.
+Esclusi i casi di gravidanza, nascita/adozione, infermità gravi e prolungate, gravi motivi personali/familiari: la sospensione deve essere richiesta nell'anno accademico precedente quello per cui la si richiede. Di conseguenza, l'iscrizione all'anno accademico per cui si chiede la sospensione non deve essere effettuata.  
 Nota bene: non è possibile richiedere la sospensione dopo i termini di iscrizione. 
 ***
 Trovi informazioni ufficiali nella [[guida dello studente]].
