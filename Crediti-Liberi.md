@@ -22,6 +22,8 @@ Gli studenti che, a seguito del passaggio interno, hanno avuto il riconoscimento
 
 ***
 ## Come faccio a scegliere un corso dal catalogo?
+Questa è la parte divertente: non puoi.   
+O meglio: puoi solo fare una classifica, mettendo i possibili corsi in ordine di preferenza. Sarà poi il Poli, che opera in modi misteriosi, a scegliere per te.  
 
 
 ***
