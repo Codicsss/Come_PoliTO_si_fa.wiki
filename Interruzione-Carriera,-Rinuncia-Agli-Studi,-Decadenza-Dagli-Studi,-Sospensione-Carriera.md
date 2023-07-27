@@ -29,4 +29,14 @@ Sarebbe meglio farla, perché se accumuli debiti prima che si accorgano che hai 
 ### Nota del redattore
 Nonostante le pressioni sociali ti dicano il contrario, non c'è nulla di sbagliato in te se decidi di abbandonare gli studi.
 ***
+## Cos'è la decadenza dagli studi?
+Chi è iscritto ad un corso di laurea triennale incorre nella decadenza (art. 15 del [Regolamento Studenti](https://didattica.polito.it/regolamenti/reg_studenti.html)) in uno dei seguenti casi:
+* Non supera entro due anni gli esami obbligatori del primo anno utili per accedere agli insegnamenti del secondo anno del percorso formativo. Chi incorre nella decadenza non potrà continuare gli studi nella medesima carriera; se intende riprendere gli studi in un corso di laurea attivo dovrà obbligatoriamente sostenere e superare il test di ammissione e collocarsi in posizione utile nella graduatoria;
+* Non supera esami per tre anni consecutivi oppure non conclude tutti gli esami previsti (esclusa la prova finale) in 6 anni. Chi incorre nella decadenza non potrà continuare gli studi nella medesima carriera; chi è decaduto può immatricolarsi successivamente al medesimo corso di Laurea (se attivo) senza dovere nuovamente sostenere il test di ammissione.  
+Le regole sulla decadenza si applicano a coloro che si sono immatricolati a partire dall'A.A. 2016/17. 
+A coloro che si sono immatricolati prima dell'A.A. 2016/17, le regole sulla decadenza si applicano iniziando il conteggio degli anni a partire dall'a.a. 2016/17 anziché dalla data di immatricolazione.
+### Conteggio degli anni
+* Gli anni di iscrizione full-time e gli anni di mancata iscrizione contano 1/anno.
+* Gli anni di iscrizione part-time contano 0,5/anno. 
+***
 Trovi informazioni ufficiali nella [[guida dello studente]].
