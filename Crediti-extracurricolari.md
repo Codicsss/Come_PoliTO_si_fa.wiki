@@ -9,6 +9,8 @@ Il Politecnico organizza varie attività facoltative che permettono di ottenere 
 #Percorso Intraprendenti
 I corsi previsti dal percorso [[intraprendenti]] permettono di ottenere crediti extracurricolari
 
+***
+
 ## Quindi, a cosa servono?
 A niente. Sono presi in considerazione nel momento in cui ti laurei, per darti un voto un po' più alto, ma non è detto che succeda nemmeno questo e non hanno nessun'altra utilità. Non è una battuta: non servono a una ceppa.  
 (Vedi: https://it.wikipedia.org/wiki/Truffa_(ordinamento_italiano))
