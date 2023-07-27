@@ -26,5 +26,7 @@ La procedura da seguire per effettuare la rinuncia agli studi è la seguente:
 * Proseguire la propria vita con il cuore più leggero.
 ### E se io smetto di frequentare e di pagare, senza fare la rinuncia agli studi?
 Sarebbe meglio farla, perché se accumuli debiti prima che si accorgano che hai smesso di frequentare probabilmente ti vengono a cercare a casa con i dobermann.
+###Nota del redattore
+Nonostante le pressioni sociali ti dicano il contrario, non c'è nulla di sbagliato in te se decidi di abbandonare gli studi.
 ***
 Trovi informazioni ufficiali nella [[guida dello studente]].
