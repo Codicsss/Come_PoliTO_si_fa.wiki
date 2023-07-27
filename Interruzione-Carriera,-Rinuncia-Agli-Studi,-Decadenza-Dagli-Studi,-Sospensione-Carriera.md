@@ -39,4 +39,12 @@ A coloro che si sono immatricolati prima dell'A.A. 2016/17, le regole sulla deca
 * Gli anni di iscrizione full-time e gli anni di mancata iscrizione contano 1/anno.
 * Gli anni di iscrizione part-time contano 0,5/anno. 
 ***
+### Cos'è la sospensione carriera?
+La sospensione è un'interruzione volontaria e temporanea della carriera che può essere concessa a tutti coloro che sono iscritti regolarmente ad un corso di Laurea/Laurea magistrale/Laurea specialistica nei seguenti casi:
+* gravidanza (allegare autocertificazione)
+* nascita/adozione di ciascun/a figlio/a per l'anno accademico precedente o successivo all'evento (allegare dichiarazione sostitutiva di certificazione oppure di atto di notorietà)
+* infermità gravi e prolungate (non inferiori a sei mesi) per l'anno accademico concomitante o successivo all'evento (allegare certificazione)
+* servizio civile nazionale, servizio civile europeo, servizio civile internazionale, servizio militare e iscrizione a istituti di formazione militare italiani (allegare dichiarazione sostitutiva di atto di notorietà) - in questo caso, la sospensione può essere richiesta una sola volta nel corso della carriera universitaria
+* gravi motivi personali o familiari (debitamente documentati e non inferiori a sei mesi)
+***
 Trovi informazioni ufficiali nella [[guida dello studente]].
