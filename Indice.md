@@ -1,6 +1,6 @@
 ## Domande - indici
 ### Indice alfabetico
-* [[Apply]]
+* [[Apply@PoliTO]]
 * [[Certificazioni di lingua inglese]]
 * [[Certificazioni di lingua italiana]]
 * [[Crediti]]
