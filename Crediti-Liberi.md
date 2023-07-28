@@ -25,7 +25,7 @@ Gli studenti che, a seguito del passaggio interno, hanno avuto il riconoscimento
 Questa è la parte divertente: non puoi.   
 O meglio: puoi solo fare una classifica, mettendo i possibili corsi in ordine di preferenza. Sarà poi il Poli, che opera in modi misteriosi, a scegliere per te.  
 
-La procedura per la scelta è questa: quando ti iscrivi al secondo o al terzo anno, devi confermare il tuo [piano carriera]([[piano di studio]]) e poi il carico didattico (cioè gli esami che vuoi dare nell’anno in cui ti stai iscrivendo).
+La procedura per la scelta è questa: quando ti iscrivi al secondo o al terzo anno, devi confermare il tuo [piano carriera](piano di studio) e poi il carico didattico (cioè gli esami che vuoi dare nell’anno in cui ti stai iscrivendo).
 
 ***
 Per saperne di più sui crediti liberi: https://didattica.polito.it/guida/2023/it/crediti_liberi_ingegneria?cds=22&sdu=32   
