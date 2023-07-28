@@ -7,6 +7,7 @@
 * [Decadenza dagli studi](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-la-decadenza-dagli-studi)
 * [Interruzione carriera](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-linterruzione-della-carriera)
 * [[Intraprendenti]]
+* [[Lezioni]]
 * [[Mense universitarie]]
 * [[Pagina personale]]
 * [[Piano di studio]]
