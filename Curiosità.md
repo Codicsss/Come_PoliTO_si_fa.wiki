@@ -1,2 +1,2 @@
 ## Il social network del Poli
-Esiste un portale che si chiama [elearning.polito.it](elearning.polito.it) e comprende anche un proto-social network tipo MSN. Nessuno lo sa, nessuno lo usa. Alcune persone riescono ad accedere, altre no. Il motivo è tuttora ignoto.
+Esiste un portale che si chiama [elearning.polito.it](www.elearning.polito.it) e comprende anche un proto-social network tipo MSN. Nessuno lo sa, nessuno lo usa. Alcune persone riescono ad accedere, altre no. Il motivo è tuttora ignoto.
