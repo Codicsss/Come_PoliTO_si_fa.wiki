@@ -4,6 +4,7 @@ No, allora:
 * Ci vai in orario di apertura
 * Ti metti in coda
 * Scegli dal bancone cosa mangiare (chiedendo ai "gentilissimi" addetti)
+* Ti rimetti in coda, stavolta per le casse
 * Prima di andare alla cassa, prendi il pane ed eventualmente un frutto o un dessert
 * Paghi
 * Mangi
