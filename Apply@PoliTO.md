@@ -14,7 +14,6 @@ Ecco la procedura per poterlo fare:
 *Dopo la registrazione, dovrai versare un contributo economico (di solito 50 euro ma trovi info nel [bando](https://www.polito.it/didattica/iscriversi-studiare-laurearsi/iscrizione/corsi-di-laurea/bandi-regolamenti-e-graduatorie/bandi-di-selezione-per-l-ammissione-ai-corsi-di-laurea-aa), il contributo non è rimborsabile perché poverini al Poli han bisogno di soldi).*
 
 _Trovi maggiori informazioni sull'iscrizione [qui](https://www.polito.it/didattica/iscriversi-studiare-laurearsi/iscrizione/corsi-di-laurea/studenti-comunitari-o-equiparati/partecipazione-ai-til-di-ingegneria-design-e-pianificazione)._
-### Se sei 
 
 ***
 
