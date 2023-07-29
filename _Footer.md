@@ -1,3 +1,5 @@
 ### Contatti utili
 **Per domande:**
 * Gruppo Telegram Studenti PoliTO: https://t.me/PolitoStudents
+**Se pe caso volessi offrirmi un ginseng cappcioc:**
+* Ko-fi: Ko-fi.com/codics
