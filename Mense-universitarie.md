@@ -7,12 +7,18 @@ No, allora:
 * Paghi
 * Mangi
 
+***
+
 ## Dove le trovo?
 C'è un elenco delle mense [qui](https://www.edisu.piemonte.it/it/sedi-e-contatti/ricerca-servizio-di-interesse?field_tipologia_servizio_tassono_tid%5B%5D=49&title=&tid=All).
+
+***
 
 ## Quanto costano?
 I prezzi ogni tanto cambiano (modo elegante per dire "raddoppiano"), ma puoi trovare [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto) le tariffe.  
 Le tariffe variano in base al tuo [[ISEE universitario]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che costa uno sfacelo.
+
+***
 
 ## Come si paga?
 Formalmente, con la [[smart card]], ma in realtà se ti funziona è un miracolo. Si paga in contanti.  
@@ -21,10 +27,14 @@ Se hai la smart card funzionante:
 * Puoi ricaricarla con soldi veri (o finti se riesci a farli accettare dalla macchinetta che non accetta neanche quelli veri) al totem che si trova all'ingresso delle mense
 * Puoi usarla per pagare saltando la fila, credo
 
+***
+
 ## Cosa si mangia?
 Risposta breve: pasta, pollo e patate.  
 Risposta media: varie preparazioni di pasta, pollo e patate.  
 Risposta lunga: 
+
+***
 
 ## E se sono celiacx?
 Leggi [qua](https://www.edisu.piemonte.it/it/servizi/ristorazione/mense/gluten-free).
