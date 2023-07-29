@@ -24,7 +24,7 @@ Le tariffe variano in base al tuo [[ISEE universitario]], ma devi presentare dom
 ## Come si paga?
 Formalmente, con la [[smart card]], ma in realtà se ti funziona è un miracolo. Si paga in contanti.
 Se hai la smart card funzionante:
-* Innanzi tutto complimenti, sei probabilmente l'unica persona al mondo
+* Innanzitutto complimenti, sei probabilmente l'unica persona al mondo
 * Puoi ricaricarla con soldi veri (o finti se riesci a farli accettare dalla macchinetta che non accetta neanche quelli veri) al totem che si trova all'ingresso delle mense
 * Puoi usarla per pagare saltando la fila, credo
 
