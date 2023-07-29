@@ -3,6 +3,7 @@ Male.
 No, allora:
 * Ci vai in orario di apertura
 * Ti metti in coda
+* Mentre sei in coda, prendi un  vassoio su cui metti un bicchiere e le posate (verifica che siano pulite, di solito non lo sono)
 * Scegli dal bancone cosa mangiare (chiedendo ai "gentilissimi" addetti)
 * Ti rimetti in coda, stavolta per le casse
 * Prima di andare alla cassa, prendi il pane ed eventualmente un frutto o un dessert
