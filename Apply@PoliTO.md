@@ -23,7 +23,7 @@ Il test TIL è il test d'ingresso del Politecnico.
 Per conoscere la struttura del TIL, consulta l'[infografica](https://www.polito.it/sites/default/files/2023-01/2-struttura.pdf).
 ### Quali sono gli argomenti?
 Gli argomenti variano in base al tuo corso di laurea. Puoi trovare i dettagli nelle Guide rapide pubblicate nella pagina personale [Apply@PoliTO](https://didattica.polito.it/pls/portal30/sviluppo.pkg_apply.login?p_lang=IT).  
-Esiste un gruppo Telegram dedicato al TIL: t.me/tilpolito
+Esiste un gruppo Telegram dedicato al TIL: https://t.me/tilpolito
 
 
 ***
