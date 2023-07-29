@@ -26,7 +26,7 @@ Formalmente, con la [[smart card]], ma in realtà se ti funziona è un miracolo.
 Se hai la smart card funzionante:
 * Innanzitutto complimenti, sei probabilmente l'unica persona al mondo
 * Puoi ricaricarla con soldi veri (o finti se riesci a farli accettare dalla macchinetta che non accetta neanche quelli veri) al totem che si trova all'ingresso delle mense
-* Puoi usarla per pagare saltando la fila, credo
+* Puoi usarla per pagare saltando la fila, credo. Semplicemente, a volte ci sono file diverse per chi paga in contanti e chi con la smart card, ma, visto che sei l'unica persona al mondo che la può usare, hai praticamente una fila solo per te
 
 ***
 
