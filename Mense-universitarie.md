@@ -32,7 +32,10 @@ Se hai la smart card funzionante:
 * Puoi pagare pasti ridotti (es. solo primo)
 
 ## Come faccio a rendere funzionante la smart card?
-Ottima domanda. Prima di tutto, è un processo che richiede mesi. In cosa consista, però, non lo sa nessuno.
+Ottima domanda. Prima di tutto, è un processo che richiede mesi.  
+In cosa consiste:
+* Non lo sa nessuno
+* Se dopo mesi non va, apri un [[ticket]] in segreteria mandando foto fronte/retro della smart card e descrivendo il problema
 ***
 
 ## Cosa si mangia?
