@@ -31,6 +31,8 @@ Se hai la smart card funzionante:
 * Puoi usarla per pagare saltando la fila, credo. Semplicemente, a volte ci sono file diverse per chi paga in contanti e chi con la smart card, ma, visto che sei l'unica persona al mondo che la può usare, hai praticamente una fila solo per te
 * Puoi pagare pasti ridotti (es. solo primo)
 
+## Come faccio a rendere funzionante la smart card?
+Ottima domanda. Prima di tutto, è un processo che richiede mesi. In cosa consista, però, non lo sa nessuno.
 ***
 
 ## Cosa si mangia?
