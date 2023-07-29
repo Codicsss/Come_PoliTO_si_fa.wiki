@@ -12,7 +12,7 @@ C'è un elenco delle mense [qui](https://www.edisu.piemonte.it/it/sedi-e-contatt
 
 ## Quanto costano?
 I prezzi ogni tanto cambiano (modo elegante per dire "raddoppiano"), ma puoi trovare [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto) le tariffe.  
-Le tariffe variano in base al tuo [[ISEE]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che costa uno sfacelo.
+Le tariffe variano in base al tuo [[ISEE universitario]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che costa uno sfacelo.
 
 ## Come si paga?
 Formalmente, con la [[smart card]], ma in realtà se ti funziona è un miracolo. Si paga in contanti.  
@@ -26,6 +26,8 @@ Risposta breve: pasta, pollo e patate.
 Risposta media: varie preparazioni di pasta, pollo e patate.  
 Risposta lunga: 
 
+## E se sono celiacx?
+Leggi [qua](https://www.edisu.piemonte.it/it/servizi/ristorazione/mense/gluten-free).
 
 ***
 Info ufficiali [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/mense).
