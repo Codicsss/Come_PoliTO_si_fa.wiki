@@ -17,6 +17,7 @@ Se previsto dal piano di studi, puoi sostituire gli insegnamenti a scelta compre
 * Altre attività formative erogate sia all’interno sia all’esterno dell’Ateneo
 * Varie combinazioni di insegnamento a scelta/attività formative/tirocinio
 
+Puoi anche fare un esame non del tuo percorso, ma devi fare richiesta al coordinatore del tuo corso quando compili il carico didattico.
 ***
 Gli studenti che, a seguito del passaggio interno, hanno avuto il riconoscimento dell'insegnamento caratterizzante come credito libero del 3° anno, potranno eliminare il modulo generico al momento della compilazione del piano carriera.
 
