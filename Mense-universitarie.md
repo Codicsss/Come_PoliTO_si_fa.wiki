@@ -17,7 +17,7 @@ C'è un elenco delle mense [qui](https://www.edisu.piemonte.it/it/sedi-e-contatt
 
 ## Quanto costano?
 I prezzi ogni tanto cambiano (modo elegante per dire "raddoppiano"), ma puoi trovare [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto) le tariffe.  
-Le tariffe variano in base al tuo [[ISEE universitario]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che è tipo uno sfacelo.
+Le tariffe variano in base al tuo [[ISEE universitario]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che è tipo uno sfacelo, a meno che tu non abbia già richiesto una [[borsa di studio]]
 
 ***
 
