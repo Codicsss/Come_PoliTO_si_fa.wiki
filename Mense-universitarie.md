@@ -1,0 +1,31 @@
+## Come funzionano le mense universitarie?
+Male.  
+No, allora:
+* Ci vai in orario di apertura
+* Ti metti in coda
+* Scegli dal bancone cosa mangiare (chiedendo ai "gentilissimi" addetti)
+* Paghi
+* Mangi
+
+## Dove le trovo?
+C'è un elenco delle mense [qui](https://www.edisu.piemonte.it/it/sedi-e-contatti/ricerca-servizio-di-interesse?field_tipologia_servizio_tassono_tid%5B%5D=49&title=&tid=All).
+
+## Quanto costano?
+I prezzi ogni tanto cambiano (modo elegante per dire "raddoppiano"), ma puoi trovare [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto) le tariffe.  
+Le tariffe variano in base al tuo [[ISEE]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che costa uno sfacelo.
+
+## Come si paga?
+Formalmente, con la [[smart card]], ma in realtà se ti funziona è un miracolo. Si paga in contanti.  
+Se hai la smart card funzionante:
+* Innanzi tutto complimenti, sei probabilmente l'unica persona al mondo
+* Puoi ricaricarla con soldi veri (o finti se riesci a farli accettare dalla macchinetta che non accetta neanche quelli veri) al totem che si trova all'ingresso delle mense
+* Puoi usarla per pagare saltando la fila, credo
+
+## Cosa si mangia?
+Risposta breve: pasta, pollo e patate.  
+Risposta media: varie preparazioni di pasta, pollo e patate.  
+Risposta lunga: 
+
+
+***
+Info ufficiali [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/mense).
