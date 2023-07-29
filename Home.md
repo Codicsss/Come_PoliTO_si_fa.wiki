@@ -18,4 +18,4 @@ Nonostante sia letteralmente il lavoro di una singola persona, la struttura dell
 ### Ringraziamenti:
 * d, che raccoglie attivamente domande per aggiornare la wiki, con un'efficienza che sicuramente io non ho
 * Lo staff e i membri del gruppo Telegram Studenti Polito (quello linkato nel piè di pagina) perché non è che io sia onnisciente: non so praticamente niente ma raccolgo conoscenza qua e là per poi metterla tutta insieme in questa wiki magica
-* Te, lettorx, che non hai fatto effettivamente niente ma si usa sempre ringraziare gli utenti. Se mi potessi pagare un cappcioc su ko-fi, avresti davvero la mia gratitudine
+* Te, lettorx, che non hai fatto effettivamente niente ma si usa sempre ringraziare gli utenti. Se mi potessi pagare un ginseng cappcioc su ko-fi, avresti davvero la mia gratitudine
