@@ -33,7 +33,7 @@ Se hai la smart card funzionante:
 ## Cosa si mangia?
 Risposta breve: pasta, pollo e patate.  
 Risposta media: varie preparazioni di pasta, pollo e patate.  
-Risposta lunga: 
+Risposta lunga: sul [profilo Instagram di EDISU](https://www.instagram.com/edisu_piemonte/) trovi il menu giornaliero.
 
 ***
 
