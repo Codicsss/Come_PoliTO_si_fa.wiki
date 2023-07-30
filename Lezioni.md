@@ -1,5 +1,5 @@
 ## Quando iniziano le lezioni?
-Trovi il calendario con la data di inizio e fine delle lezioni nella [[guida dello studente]], disponibile a [questo link](https://didattica.polito.it/guida/).
+Trovi il calendario con la data di inizio e fine delle lezioni nella [[guida dello studente]]. Per accedere direttamente al calendario, apri [questo link](https://didattica.polito.it/guida/).
 
 ***
 
