@@ -12,6 +12,7 @@
 * [[Lezioni]]
 * [[Mense universitarie]]
 * [[Pagina personale]]
+* [[Piano didattico]]
 * [[Piano di studio]]
 * [Portale della didattica](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Pagina-Personale)
 * [Rinuncia agli studi](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-la-rinuncia-agli-studi)
