@@ -1,7 +1,7 @@
 ## Domande - indici
 ### Indice alfabetico   
 * [[Apply@PoliTO]]
-+ [[Carico didattico]]
+* [[Carico didattico]]
 * [[Certificazioni di lingua inglese]]
 * [[Certificazioni di lingua italiana]]
 * [[Crediti]]
