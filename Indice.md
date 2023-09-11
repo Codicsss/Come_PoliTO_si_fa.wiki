@@ -6,6 +6,8 @@
 * [[Certificazioni di lingua italiana]]
 * [[Crediti]]
 * [Decadenza dagli studi](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-la-decadenza-dagli-studi)
+* [[Guida ai corsi]]
+* [[Guida dello studente]]
 * [Interruzione carriera](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-linterruzione-della-carriera)
 * [Immatricolazione](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Apply@PoliTO)
 * [[Intraprendenti]]
