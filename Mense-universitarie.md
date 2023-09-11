@@ -10,7 +10,7 @@ No, allora:
 * Paghi
 * Mangi
 
-_Disclaimer: tenete d'occhio le mense, a loro piace cambiare. Da un giorno all'altro, i cordoni che delimitano la fila potrebbero spostarsi, così come i distributori che contengono il pane.
+_Disclaimer: tenete d'occhio le mense, a loro piace cambiare. Da un giorno all'altro, i cordoni che delimitano la fila potrebbero spostarsi, così come i distributori che contengono il pane._
 ***
 
 ## Dove le trovo?
