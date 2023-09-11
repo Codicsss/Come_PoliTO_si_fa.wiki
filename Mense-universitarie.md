@@ -1,15 +1,16 @@
 ## Come funzionano le mense universitarie?
 Male.  
 No, allora:
-* Ci vai in orario di apertura
+* Ci vai in orario di apertura, che puoi consultare [qui](https://www.edisu.piemonte.it/it/sedi-e-contatti/ricerca-servizio-di-interesse?field_tipologia_servizio_tassono_tid%5B%5D=49&title=&tid=All)
 * Ti metti in coda
 * Mentre sei in coda, prendi un  vassoio su cui metti un bicchiere e le posate (verifica che siano pulite, di solito non lo sono)
 * Scegli dal bancone cosa mangiare (chiedendo ai "gentilissimi" addetti)
 * Ti rimetti in coda, stavolta per le casse
-* Prima di andare alla cassa, prendi il pane ed eventualmente un frutto o un dessert
+* Prima di andare alla cassa, prendi del pane (UN panino, potresti ricevere una valanga di insulti se ne prendi due) ed eventualmente un frutto **O** un dessert
 * Paghi
 * Mangi
 
+_Disclaimer: tenete d'occhio le mense, a loro piace cambiare. Da un giorno all'altro, i cordoni che delimitano la fila potrebbero spostarsi, così come i distributori che contengono il pane.
 ***
 
 ## Dove le trovo?
@@ -19,7 +20,7 @@ C'è un elenco delle mense [qui](https://www.edisu.piemonte.it/it/sedi-e-contatt
 
 ## Quanto costano?
 I prezzi ogni tanto cambiano (modo elegante per dire "raddoppiano"), ma puoi trovare [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto) le tariffe.  
-Le tariffe variano in base al tuo [[ISEE universitario]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che è tipo uno sfacelo, a meno che tu non abbia già richiesto una [[borsa di studio]]
+Le tariffe variano in base al tuo [[ISEE universitario]], ma devi presentare domanda per avere la tariffa agevolata (info [qui](https://www.edisu.piemonte.it/it/servizi/ristorazione/formule-e-tariffe-di-pasto/richiedere-il-servizio)), altrimenti paghi il prezzo completo che è tipo uno sfacelo - a meno che tu non abbia già richiesto una [[borsa di studio]].
 
 ***
 
@@ -28,7 +29,7 @@ Formalmente, con la [[smart card]], ma in realtà se ti funziona è un miracolo.
 Se hai la smart card funzionante:
 * Innanzitutto complimenti, sei probabilmente l'unica persona al mondo
 * Puoi ricaricarla con soldi veri (o finti se riesci a farli accettare dalla macchinetta che non accetta neanche quelli veri) al totem che si trova all'ingresso delle mense
-* Puoi usarla per pagare saltando la fila, credo. Semplicemente, a volte ci sono file diverse per chi paga in contanti e chi con la smart card, ma, visto che sei l'unica persona al mondo che la può usare, hai praticamente una fila solo per te
+* Puoi usarla per pagare saltando la fila, credo. Non è un pass saltafila, semplicemente, a volte ci sono file diverse per chi paga in contanti e chi con la smart card, ma, visto che sei l'unica persona al mondo che la può usare, hai praticamente una fila solo per te
 * Puoi pagare pasti ridotti (es. solo primo)
 
 ## Come faccio a rendere funzionante la smart card, se non funziona?
