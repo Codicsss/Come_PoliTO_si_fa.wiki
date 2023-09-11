@@ -1,10 +1,9 @@
 ## Domande - indici
-### Indice alfabetico
+### Indice alfabetico   
 * [[Apply@PoliTO]]
 + [[Carico didattico]]
 * [[Certificazioni di lingua inglese]]
 * [[Certificazioni di lingua italiana]]
-* [[Consigli per le matricole]]
 * [[Crediti]]
 * [Decadenza dagli studi](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-la-decadenza-dagli-studi)
 * [Interruzione carriera](https://github.com/Codicsss/Come_PoliTO_si_fa/wiki/Interruzione-Carriera,-Rinuncia-Agli-Studi,-Decadenza-Dagli-Studi,-Sospensione-Carriera#cosè-linterruzione-della-carriera)
